@@ -1,0 +1,27 @@
+body{
+
+    font-family:Arial;
+
+    margin:40px;
+
+}
+
+.controls{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+#preview{
+
+    border:1px solid black;
+
+    padding:20px;
+
+    min-height:150px;
+
+}
