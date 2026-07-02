@@ -10,7 +10,7 @@ with open('code128.csv', mode='r', newline='', encoding='utf-8') as file:
     csv_reader = csv.reader(file)
     
     for row in itertools.islice(csv_reader, 1, None):
-        lookup_width.append(row[4])
+        lookup_width.append(str(row[4]))
         value_to_char_A[int(row[0])] = row[1]
         value_to_char_B[int(row[0])] = row[2]
         value_to_char_C[int(row[0])] = row[3]
